@@ -1,7 +1,68 @@
-# OS junk
+# ---------- 操作系统 ----------
 .DS_Store
 Thumbs.db
 desktop.ini
+$RECYCLE.BIN/
 
-# Logs
+# ---------- 编辑器 / IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- 日志 / 临时文件 ----------
 *.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+gcm-diagnose.log
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---------- Node.js ----------
+node_modules/
+dist/
+.npm/
+*.tsbuildinfo
+
+# ---------- C/C++ 及嵌入式（Keil / STM32CubeIDE / VS） ----------
+*.o
+*.obj
+*.axf
+*.elf
+*.map
+*.crf
+*.dep
+*.lnp
+*.uvguix.*
+*.uvoptx
+*.scvd
+Objects/
+Listings/
+DebugConfig/
+RTE/
+MDK-ARM/*/Objects/
+MDK-ARM/*/Listings/
+.vs/
+*.user
+*.suo
+*.VC.db
+
+# ---------- 构建产物 ----------
+build/
+out/
+bin/
+obj/
